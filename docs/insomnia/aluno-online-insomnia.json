@@ -1,0 +1,24 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-25T14:10:00.000Z",
+  "__export_source": "codex",
+  "resources": [
+    {"_id":"wrk_aluno_online","_type":"workspace","name":"Aluno Online","description":"Colecao de requisicoes da API Aluno Online"},
+    {"_id":"env_aluno_online","_type":"environment","parentId":"wrk_aluno_online","name":"Base Environment","data":{"base_url":"http://localhost:8080"}},
+    {"_id":"req_post_aluno","_type":"request","parentId":"wrk_aluno_online","name":"POST /alunos","method":"POST","url":"{{ _.base_url }}/alunos","body":{"mimeType":"application/json","text":"{\n  \"nome\": \"Carlos Lima\",\n  \"cpf\": \"12345678901\",\n  \"email\": \"carlos@email.com\"\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_get_alunos","_type":"request","parentId":"wrk_aluno_online","name":"GET /alunos","method":"GET","url":"{{ _.base_url }}/alunos"},
+    {"_id":"req_get_aluno_id","_type":"request","parentId":"wrk_aluno_online","name":"GET /alunos/1","method":"GET","url":"{{ _.base_url }}/alunos/1"},
+    {"_id":"req_put_aluno","_type":"request","parentId":"wrk_aluno_online","name":"PUT /alunos/1","method":"PUT","url":"{{ _.base_url }}/alunos/1","body":{"mimeType":"application/json","text":"{\n  \"nome\": \"Maria Silva Atualizada\",\n  \"cpf\": \"11122233344\",\n  \"email\": \"maria.atualizada@email.com\"\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_delete_aluno","_type":"request","parentId":"wrk_aluno_online","name":"DELETE /alunos/3","method":"DELETE","url":"{{ _.base_url }}/alunos/3"},
+    {"_id":"req_post_professor","_type":"request","parentId":"wrk_aluno_online","name":"POST /professores","method":"POST","url":"{{ _.base_url }}/professores","body":{"mimeType":"application/json","text":"{\n  \"nome\": \"Kelson Almeida\",\n  \"email\": \"kelson.novo@programaai.dev\",\n  \"especialidade\": \"Backend Java/Spring\"\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_get_professores","_type":"request","parentId":"wrk_aluno_online","name":"GET /professores","method":"GET","url":"{{ _.base_url }}/professores"},
+    {"_id":"req_put_professor","_type":"request","parentId":"wrk_aluno_online","name":"PUT /professores/1","method":"PUT","url":"{{ _.base_url }}/professores/1","body":{"mimeType":"application/json","text":"{\n  \"nome\": \"Kelson Almeida\",\n  \"email\": \"kelson@programaai.dev\",\n  \"especialidade\": \"Backend Java e Spring Boot\"\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_delete_professor","_type":"request","parentId":"wrk_aluno_online","name":"DELETE /professores/2","method":"DELETE","url":"{{ _.base_url }}/professores/2"},
+    {"_id":"req_post_disciplina","_type":"request","parentId":"wrk_aluno_online","name":"POST /disciplinas","method":"POST","url":"{{ _.base_url }}/disciplinas","body":{"mimeType":"application/json","text":"{\n  \"nome\": \"Tecnologias para Back-end I\",\n  \"codigo\": \"BACK1-NOVO\",\n  \"cargaHoraria\": 60,\n  \"professorId\": 1\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_get_disciplinas","_type":"request","parentId":"wrk_aluno_online","name":"GET /disciplinas","method":"GET","url":"{{ _.base_url }}/disciplinas"},
+    {"_id":"req_post_matricula","_type":"request","parentId":"wrk_aluno_online","name":"POST /matriculas","method":"POST","url":"{{ _.base_url }}/matriculas","body":{"mimeType":"application/json","text":"{\n  \"alunoId\": 1,\n  \"disciplinaId\": 1\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_patch_notas","_type":"request","parentId":"wrk_aluno_online","name":"PATCH /matriculas/1/notas","method":"PATCH","url":"{{ _.base_url }}/matriculas/1/notas","body":{"mimeType":"application/json","text":"{\n  \"nota1\": 8.0,\n  \"nota2\": 9.0\n}"},"headers":[{"name":"Content-Type","value":"application/json"}]},
+    {"_id":"req_get_historico","_type":"request","parentId":"wrk_aluno_online","name":"GET /alunos/1/historico","method":"GET","url":"{{ _.base_url }}/alunos/1/historico"}
+  ]
+}

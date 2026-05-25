@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: aluno_online_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: aluno_online
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5434:5432"
+    volumes:
+      - aluno_online_pgdata:/var/lib/postgresql/data
+
+volumes:
+  aluno_online_pgdata:
